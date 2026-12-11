@@ -18,7 +18,7 @@ The Lead's `delegate_task` briefs must say `First read Agent-Files/<ROLE>.md` wi
 
 ## Team
 
-The Lead is Claude Opus 5.5 High (`claude-opus-5-5` on `claudeAgent`, full-access) and writes `SPEC.md` after consulting Neon; Zach approves the spec and test plan. Builders are Claude Opus 5.5 High. The Playtester is GPT-6.2 Astra Low (`gpt-6.2-astra`). Neon is Gemini 4 Neon Medium (`gemini-4-neon` on `antigravity`, `thought_level: "medium"`) and acts as SPEC critic, scope judge, and docs/changelog Copywriter. The Dispatcher is Grok Bot. Full duties are in the role files.
+The Lead is Claude Opus 5.5 High (`claude-opus-5-5` on `claudeAgent`, full-access) and writes `SPEC.md` after consulting Neon; Zach approves the spec and test plan. Builders are Claude Opus 5.5 High. The Playtester is GPT-6.3 Astra High (`gpt-6.3-astra`). Neon is Gemini 4 Neon Medium (`gemini-4-neon` on `antigravity`, `thought_level: "medium"`) and acts as SPEC critic, scope judge, and docs/changelog Copywriter. The Dispatcher is Grok Bot. Full duties are in the role files.
 
 ## Rules
 - Every handoff uses the BRIEF format below.
@@ -62,7 +62,7 @@ DO NOT: Do not ship TestFlight or log user photos. Do not push or merge to `main
 RETURN: Files changed and the build result.
 
 ### Example (Playtester)
-BRIEF FOR: Playtester (GPT-6.2 Astra, effort Low, write access for guardrailed review-fix commits only)
+BRIEF FOR: Playtester (GPT-6.3 Astra, effort High, write access for guardrailed review-fix commits only)
 ROLE: Playtester
 GOAL: Hammer the change to find every bug a real user would hit.
 CONTEXT: Use the TEST PLAN in SPEC.md as the DONE WHEN checklist, then also run the standard edge cases.
